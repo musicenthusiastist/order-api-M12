@@ -1,2 +1,4 @@
 node_modules/
-orders.db
+coverage/
+.env
+*.log
